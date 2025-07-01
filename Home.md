@@ -17,9 +17,4 @@
 ## 📚 Wiki Navigation
 
 - [Getting Started](Getting-Started)  
-- [Core Concepts](Core-Concepts)  
-- [React Integration](React-Integration)  
-- [Server-Side Rendering (SSR)](SSR)  
-- [Persistence](Persistence)  
-- [Middleware](Middleware)  
 - [FAQ](FAQ)
