@@ -14,7 +14,3 @@
 
 ---
 
-## 📚 Wiki Navigation
-
-- [Getting Started](Getting-Started)  
-- [FAQ](FAQ)
